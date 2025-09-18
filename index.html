@@ -1,0 +1,66 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body
+    class="w-screen h-screen bg-gradient-to-r from-orange-200 to-orange-400 flex justify-center items-center"
+  >
+    <div class="container w-auto h-auto bg-white rounded-2xl p-5">
+      <h1 class="text-5xl font-bold text-center m-3 mb-4">Expense Tracker</h1>
+      <hr class="mb-5" />
+
+      <form id="form">
+        <input
+          id="text"
+          type="text"
+          placeholder="Enter Transaction Name"
+          required
+          class="w-full rounded-2xl bg-gray-300 p-3 mb-3"
+        />
+        <input
+          id="number"
+          type="number"
+          placeholder="Enter Amount (+ for income, - for expense)"
+          required
+          class="w-full rounded-2xl bg-gray-300 p-3 mb-3"
+        />
+        <br />
+        <button
+          class="w-full px-6 py-3 rounded-2xl bg-gradient-to-r from-gray-300 to-zinc-500 text-white font-bold shadow-md hover:from-zinc-500 hover:to-gray-300 hover:scale-105 hover:shadow-xl transition-all duration-300"
+          id="btn"
+        >
+          Add Transaction
+        </button>
+      </form>
+
+      <h3 class="text-4xl font-medium text-center mt-4 mb-4">Transactions</h3>
+      <ul id="list">
+        <!-- <div
+          class="w-full bg-gray-600 rounded-2xl text-2xl p-3 mb-4 text-white flex justify-between"
+        >
+          <span>${textVal}</span>
+          <span>Rs. ${numberVal}</span>
+        </div> -->
+      </ul>
+      <div class="flex justify-center gap-6 mt-6 text-center">
+        <div class="border-2 p-4 rounded-xl w-40 bg-gray-200">
+          <h2 class="text-lg font-bold">Income</h2>
+          <p id="incomeBox" class="text-2xl">Rs. 0</p>
+        </div>
+        <div class="border-2 p-4 rounded-xl w-40 bg-gray-200">
+          <h2 class="text-lg font-bold">Balance</h2>
+          <p id="balanceBox" class="text-2xl">Rs. 0</p>
+        </div>
+        <div class="border-2 p-4 rounded-xl w-40 bg-gray-200">
+          <h2 class="text-lg font-bold">Expense</h2>
+          <p id="expenseBox" class="text-2xl">Rs. 0</p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
